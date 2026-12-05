@@ -1,0 +1,7 @@
+backups/
+full-rebuild-backups/
+*.PRE_*
+*.BROKEN_*
+*.bak
+*.bak.*
+.env
