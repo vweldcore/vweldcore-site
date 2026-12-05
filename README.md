@@ -1,25 +1,9 @@
-# VWELDCORE
+# VWELDCORE Innovations Nig Limited
 
-Android + Termux automation infrastructure and lightweight mobile DevOps workflows.
+Source of https://www.vweldcore.com.ng (static site, GitHub Pages).
 
-## Core Focus
+Cold rooms, blast freezers, ice block machines, water chillers and stainless steel fabrication. CAC RC 8909233.
 
-- Android infrastructure automation
-- Termux operational tooling
-- Lightweight deployment systems
-- Mobile DevOps workflows
-- TON payment integrations
-- Automation scripting
+## Local preview
 
-## Website
-
-https://vweldcore.github.io/vweldcore-site/
-
-## Infrastructure
-
-VWELDCORE operates lightweight mobile-first operational infrastructure optimized for Android + Termux environments.
-
-## Contact
-
-Telegram + TON Wallet operations enabled.
-
+    python -m http.server 8080

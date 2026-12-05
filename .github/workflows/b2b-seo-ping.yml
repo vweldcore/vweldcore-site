@@ -6,20 +6,18 @@ jobs:
   indexnow-ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Notify IndexNow & Sitemap Crawlers
+      - uses: actions/checkout@v4
+      - name: Submit sitemap URLs to IndexNow
         run: |
-          curl -s -X POST "https://indexnow.org" \
-            -H "Content-Type: application/json" \
-            -d '{
-              "host": "://vweldcore.com.ng",
-              "key": "vweldcore2026b2bindexnow",
-              "keyLocation": "https://vweldcore.com.ngvweldcore2026b2bindexnow.txt",
-              "urlList": [
-                "https://vweldcore.com.ng",
-                "https://vweldcore.com.ngcold-rooms-lagos.html",
-                "https://vweldcore.com.ngstainless-steel-fabrication.html",
-                "https://vweldcore.com.ngspecs.html",
-                "https://vweldcore.com.ngprofile.html"
-              ]
-            }' || true
-          curl -s "https://www.google.com/ping?sitemap=https://vweldcore.com.ngsitemap.xml" || true
+          sleep 90
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r'<loc>(.*?)</loc>', open('sitemap.xml').read())
+          body = json.dumps({"host": "www.vweldcore.com.ng", "key": "vweldcore2026b2bindexnow",
+              "keyLocation": "https://www.vweldcore.com.ng/vweldcore2026b2bindexnow.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+          try:
+              print(urllib.request.urlopen(req, timeout=30).status)
+          except Exception as e:
+              print("IndexNow ping failed:", e)
+          PY
