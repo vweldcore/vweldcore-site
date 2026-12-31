@@ -2,9 +2,9 @@
 (function () {
   'use strict';
   var PAY = {
-    ice: '',
-    coldsmall: '',
-    coldbig: '',
+    ice: 'https://paystack.shop/pay/9tz7p95klg',
+    coldsmall: 'https://paystack.shop/pay/8yh-zw4w3h',
+    coldbig: 'https://paystack.shop/pay/way1l1qmb6',
     foodline: ''
   };
   var OK = /^https:\/\/(paystack\.com|paystack\.shop)\/(pay\/)?[A-Za-z0-9_-]+$/;
