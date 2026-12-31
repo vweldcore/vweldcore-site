@@ -5,7 +5,7 @@
     ice: 'https://paystack.shop/pay/9tz7p95klg',
     coldsmall: 'https://paystack.shop/pay/8yh-zw4w3h',
     coldbig: 'https://paystack.shop/pay/way1l1qmb6',
-    foodline: ''
+    foodline: 'https://paystack.shop/pay/1w4g920ve3'
   };
   var OK = /^https:\/\/(paystack\.com|paystack\.shop)\/(pay\/)?[A-Za-z0-9_-]+$/;
   document.querySelectorAll('[data-pkg]').forEach(function (a) {
