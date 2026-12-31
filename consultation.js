@@ -19,3 +19,10 @@
     }
   });
 })();
+
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('[data-pkg]');
+  if (!a || typeof window.gtag !== 'function') return;
+  var kind = a.href.indexOf('paystack') > -1 ? 'pay_click_' : 'book_click_';
+  window.gtag('event', kind + a.getAttribute('data-pkg'));
+});
