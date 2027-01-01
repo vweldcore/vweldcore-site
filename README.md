@@ -1,4 +1,4 @@
-# VWELDCORE Innovations Nig Limited
+# VWELDCORE Innovations NG Limited
 
 Source of https://www.vweldcore.com.ng (static site, GitHub Pages).
 
